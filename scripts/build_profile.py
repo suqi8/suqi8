@@ -35,14 +35,14 @@ SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaH
 
 THEMES = {
     "dark": {
-        "bg": "none", "border": "#30363d", "bar": "none",
+        "bg": "#1c1520", "border": "#3d2a3a", "bar": "#261b2a",
         "text": "#e7e2f0", "muted": "#7f7891", "key": "#ff9ec0", "accent": "#8fd3ff",
-        "heat": ["#24232e", "#1f5e7f", "#2e90c2", "#5cc2ef", "#b4eeff"],
+        "heat": ["#2c2130", "#1f5e7f", "#2e90c2", "#5cc2ef", "#b4eeff"],
     },
     "light": {
-        "bg": "none", "border": "#e6d3dd", "bar": "none",
+        "bg": "#fff4f8", "border": "#f5cfdf", "bar": "#ffe6f0",
         "text": "#3d3748", "muted": "#9a8fa8", "key": "#d6507f", "accent": "#2f86c2",
-        "heat": ["#efeaf1", "#bde4f6", "#7ac7ea", "#3a9fd2", "#1d6898"],
+        "heat": ["#fbe3ec", "#bde4f6", "#7ac7ea", "#3a9fd2", "#1d6898"],
     },
 }
 DOTS = ["#ff6b8b", "#ffc66d", "#7ee0a8"]
