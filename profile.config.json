@@ -1,0 +1,40 @@
+{
+  "username": "suqi8",
+  "branch": "main",
+  "prompt_host": "github",
+
+  "info": {
+    "OS": "Android · ColorOS · HyperOS",
+    "Host": "github.com/suqi8",
+    "Shell": "Kotlin · Compose Multiplatform",
+    "Focus": "OShin · COUI · ImageStudio · NaiCode",
+    "Contact": "github.com/suqi8 · issues welcome"
+  },
+
+  "languages": {
+    "top": 4,
+    "include_forks": false,
+    "exclude": ["HTML", "CSS", "Makefile", "Batchfile", "Dockerfile"]
+  },
+
+  "portrait": {
+    "path": "assets/portrait.jpg",
+    "cols": 96,
+    "cell": 4.4,
+    "bg_saturation_max": 0.35,
+    "bg_value_min": 0.72,
+    "edge_threshold": 30,
+    "min_island": 80,
+    "saturation": 1.15,
+    "contrast": 1.06,
+    "seed_bottom": false,
+    "seed_sides_until": 0.84,
+    "credit": "art: 甘城なつき (@amsrntk3)"
+  },
+
+  "buttons": [
+    { "label": "OShin", "sub": "ColorOS 辅助模块", "url": "https://github.com/suqi8/OShin", "repo": "suqi8/OShin", "color": "#ffb3c8" },
+    { "label": "COUI", "sub": "ColorOS 17 风格 Compose UI", "url": "https://github.com/suqi8/coui", "repo": "suqi8/coui", "color": "#b9dcff" },
+    { "label": "ImageStudio", "sub": "跨平台 ROM 定制工具", "url": "https://github.com/suqi8/ImageStudio", "repo": "suqi8/ImageStudio", "color": "#d7c8ff" }
+  ]
+}
