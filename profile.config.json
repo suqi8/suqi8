@@ -21,6 +21,7 @@
     "path": "assets/portrait.jpg",
     "cols": 96,
     "cell": 4.4,
+    "cutout": false,
     "bg_saturation_max": 0.35,
     "bg_value_min": 0.72,
     "edge_threshold": 30,

@@ -35,12 +35,12 @@ SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaH
 
 THEMES = {
     "dark": {
-        "bg": "#16151d", "border": "#2b2937", "bar": "#1d1c26", "screen": "#121118",
+        "bg": "none", "border": "#30363d", "bar": "none",
         "text": "#e7e2f0", "muted": "#7f7891", "key": "#ff9ec0", "accent": "#8fd3ff",
         "heat": ["#24232e", "#1f5e7f", "#2e90c2", "#5cc2ef", "#b4eeff"],
     },
     "light": {
-        "bg": "#fffafc", "border": "#f1dbe5", "bar": "#fdf0f5", "screen": "#1b1a23",
+        "bg": "none", "border": "#e6d3dd", "bar": "none",
         "text": "#3d3748", "muted": "#9a8fa8", "key": "#d6507f", "accent": "#2f86c2",
         "heat": ["#efeaf1", "#bde4f6", "#7ac7ea", "#3a9fd2", "#1d6898"],
     },
@@ -189,6 +189,8 @@ def portrait_dots() -> tuple[int, int, list[tuple[int, int, str, float, bool]]]:
     edge = hi.convert("L").filter(ImageFilter.FIND_EDGES).filter(ImageFilter.MaxFilter(3)).load()
     hp = hi.load()
     px = im.resize((cols, rows), Image.LANCZOS).load()
+    if not p.get("cutout", True):  # render the whole picture, every dot
+        return cols, rows, [(x, y, "#%02x%02x%02x" % px[x, y], 1.0, False) for y in range(rows) for x in range(cols)]
 
     def bg_like(c):
         _, s, v = colorsys.rgb_to_hsv(*(x / 255 for x in c))
@@ -311,8 +313,6 @@ def render_card(t: dict, data: dict, grid) -> str:
         o.append(f'<circle cx="{22 + i * 20}" cy="{BAR/2}" r="6" fill="{c}"/>')
     o.append(f'<text x="{W/2}" y="{BAR/2 + 5}" text-anchor="middle" class="m mu" font-size="13">{esc(USER)}@{esc(CFG["prompt_host"])}: ~ — neofetch</text>')
 
-    # portrait screen
-    o.append(f'<rect x="{sx-8}" y="{sy-8}" width="{pw+16}" height="{ph+16}" rx="10" fill="{t["screen"]}"/>')
     o.append('<g>')
     for x, y, color, fade, is_bg in dots:
         cx, cy = sx + x * cell + cell / 2, sy + y * cell + cell / 2
