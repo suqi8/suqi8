@@ -35,9 +35,9 @@ SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaH
 
 # Same pastel-pink card in both GitHub themes: it is meant to look pink everywhere.
 PINK = {
-        "bg": "#fff0f6", "bg2": "#ffdcea", "border": "#f6b3cd", "bar": "#ffd0e3",
-        "text": "#4b3048", "muted": "#b27a99", "key": "#e0457b", "accent": "#3b8fd0",
-        "heat": ["#ffd6e6", "#ffb0cd", "#ff86b1", "#f05c90", "#cf336d"],
+        "bg": "#fefdfd", "bg2": "#fbf8f9", "border": "#ebe3e7", "bar": "#f6f1f3",
+        "text": "#3d3540", "muted": "#9a8c94", "key": "#b85a7e", "accent": "#3b8fd0",
+        "heat": ["#f2edef", "#ead8df", "#dcbac8", "#c995ab", "#b2728d"],
     }
 THEMES = {"dark": PINK, "light": PINK}
 DOTS = ["#ff6b8b", "#ffc66d", "#7ee0a8"]
