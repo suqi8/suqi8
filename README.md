@@ -2,9 +2,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/card-dark.svg?v=1a79d8574c">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/card-light.svg?v=498f0b7e53">
-  <img alt="suqi8 neofetch" src="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/card-light.svg?v=498f0b7e53" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/card-dark.svg?v=3a182a24cb">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/card-light.svg?v=3a182a24cb">
+  <img alt="suqi8 neofetch" src="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/card-light.svg?v=3a182a24cb" width="100%">
 </picture>
 
 <p>
@@ -14,9 +14,9 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/heatmap-dark.svg?v=5612ca8d67">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/heatmap-light.svg?v=cb0e345151">
-  <img alt="contribution heatmap" src="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/heatmap-light.svg?v=cb0e345151" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/heatmap-dark.svg?v=38d8c00ed3">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/heatmap-light.svg?v=38d8c00ed3">
+  <img alt="contribution heatmap" src="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/heatmap-light.svg?v=38d8c00ed3" width="100%">
 </picture>
 
 </div>

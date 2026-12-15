@@ -33,18 +33,13 @@ UA = f"{USER}-profile-builder"
 FONT = "'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace"
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
 
-THEMES = {
-    "dark": {
-        "bg": "#1c1520", "border": "#3d2a3a", "bar": "#261b2a",
-        "text": "#e7e2f0", "muted": "#7f7891", "key": "#ff9ec0", "accent": "#8fd3ff",
-        "heat": ["#2c2130", "#1f5e7f", "#2e90c2", "#5cc2ef", "#b4eeff"],
-    },
-    "light": {
-        "bg": "#fff4f8", "border": "#f5cfdf", "bar": "#ffe6f0",
-        "text": "#3d3748", "muted": "#9a8fa8", "key": "#d6507f", "accent": "#2f86c2",
-        "heat": ["#fbe3ec", "#bde4f6", "#7ac7ea", "#3a9fd2", "#1d6898"],
-    },
-}
+# Same pastel-pink card in both GitHub themes: it is meant to look pink everywhere.
+PINK = {
+        "bg": "#fff0f6", "bg2": "#ffdcea", "border": "#f6b3cd", "bar": "#ffd0e3",
+        "text": "#4b3048", "muted": "#b27a99", "key": "#e0457b", "accent": "#3b8fd0",
+        "heat": ["#ffd6e6", "#ffb0cd", "#ff86b1", "#f05c90", "#cf336d"],
+    }
+THEMES = {"dark": PINK, "light": PINK}
 DOTS = ["#ff6b8b", "#ffc66d", "#7ee0a8"]
 PALETTE = ["#ff9ec0", "#ffc8a2", "#fff1a8", "#b8f0c8", "#a6e4ff", "#b9c8ff", "#d7c8ff", "#e7e2f0"]
 
@@ -305,7 +300,8 @@ def render_card(t: dict, data: dict, grid) -> str:
         ".cur{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}",
         "@media (prefers-reduced-motion:reduce){.ln{animation:none;opacity:1}.cur{animation:none}}",
         "</style>",
-        f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="14" fill="{t["bg"]}" stroke="{t["border"]}"/>',
+        f'<defs><linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t["bg"]}"/><stop offset="1" stop-color="{t.get("bg2", t["bg"])}"/></linearGradient></defs>',
+        f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="14" fill="url(#bgg)" stroke="{t["border"]}"/>',
         f'<path d="M14.5 .5h{W-29}a14 14 0 0 1 14 14v{BAR-14}h-{W-1}v-{BAR-14}a14 14 0 0 1 14-14z" fill="{t["bar"]}"/>',
         f'<line x1="1" y1="{BAR}.5" x2="{W-1}" y2="{BAR}.5" stroke="{t["border"]}"/>',
     ]
@@ -393,7 +389,8 @@ def render_heatmap(t: dict, data: dict) -> str:
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="contribution heatmap">',
         "<style>.c{opacity:0;animation:pop .5s ease-out forwards}@keyframes pop{to{opacity:1}}"
         "@media (prefers-reduced-motion:reduce){.c{animation:none;opacity:1}}</style>",
-        f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="14" fill="{t["bg"]}" stroke="{t["border"]}"/>',
+        f'<defs><linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t["bg"]}"/><stop offset="1" stop-color="{t.get("bg2", t["bg"])}"/></linearGradient></defs>',
+        f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="14" fill="url(#bgg)" stroke="{t["border"]}"/>',
         paw(PAD + 10, 32, 1.25, t["key"]),
         f'<text x="{PAD + 26}" y="37" font-family="{FONT}" font-size="15" font-weight="700" fill="{t["text"]}">{fmt(data["contrib_total"])} contributions in the last year</text>',
         f'<text x="{W - PAD}" y="37" text-anchor="end" font-family="{FONT}" font-size="13" fill="{t["muted"]}">streak <tspan fill="{t["key"]}" font-weight="700">{data["streak_cur"]}d</tspan> · best <tspan fill="{t["accent"]}" font-weight="700">{data["streak_best"]}d</tspan></text>',
