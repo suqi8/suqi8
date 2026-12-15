@@ -2,9 +2,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/card-dark.svg?v=1a79d8574c">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/card-light.svg?v=498f0b7e53">
-  <img alt="suqi8 neofetch" src="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/card-light.svg?v=498f0b7e53" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/card-dark.svg?v=0838e8fc0a">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/card-light.svg?v=0508d34f38">
+  <img alt="suqi8 neofetch" src="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/card-light.svg?v=0508d34f38" width="100%">
 </picture>
 
 <p>

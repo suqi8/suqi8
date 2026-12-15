@@ -29,8 +29,7 @@
     "saturation": 1.15,
     "contrast": 1.06,
     "seed_bottom": false,
-    "seed_sides_until": 0.84,
-    "credit": "art: 甘城なつき (@amsrntk3)"
+    "seed_sides_until": 0.84
   },
 
   "buttons": [
