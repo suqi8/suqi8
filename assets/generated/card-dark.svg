@@ -5,7 +5,8 @@
 .ln{opacity:0;animation:in .45s ease-out forwards}
 @keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
 .cur{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.ln{animation:none;opacity:1}.cur{animation:none}}
+.tw{animation:tw 2.4s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.25}50%{opacity:.9}}
+@media (prefers-reduced-motion:reduce){.ln{animation:none;opacity:1}.cur,.tw{animation:none}}
 </style>
 <defs><linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fefdfd"/><stop offset="1" stop-color="#fbf8f9"/></linearGradient></defs>
 <rect x=".5" y=".5" width="1081" height="763" rx="14" fill="url(#bgg)" stroke="#ebe3e7"/>
@@ -15,6 +16,7 @@
 <circle cx="42" cy="19.0" r="6" fill="#ffc66d"/>
 <circle cx="62" cy="19.0" r="6" fill="#7ee0a8"/>
 <text x="541.0" y="24.0" text-anchor="middle" class="m mu" font-size="13">suqi8@github: ~ — neofetch</text>
+<g transform="translate(1048 21.0) scale(1.05)"><path d="M-9 -2 L-8 -12 L-2 -7 Q0 -8 2 -7 L8 -12 L9 -2 Q9 7 0 7 Q-9 7 -9 -2z" fill="#9a8c94"/><circle cx="-3.6" cy="-1" r="1.3" fill="#fefdfd"/><circle cx="3.6" cy="-1" r="1.3" fill="#fefdfd"/><path d="M-1.6 2.2 Q0 3.6 1.6 2.2" fill="none" stroke="#fefdfd" stroke-width="1" stroke-linecap="round"/></g>
 <g>
 <circle cx="36.2" cy="62.2" r="1.94" fill="#ffffff"/>
 <circle cx="40.6" cy="62.2" r="1.94" fill="#ffffff"/>
@@ -13938,30 +13940,40 @@
 <circle cx="454.2" cy="695.8" r="1.94" fill="#ffffff"/>
 </g>
 <text x="245.20000000000002" y="724.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="11" fill="#9a8c94">art: 甘城なつき (@amsrntk3)</text>
-<text x="496.40000000000003" y="171.0" class="m ln" style="animation-delay:0.15s"><tspan class="k">suqi8</tspan><tspan class="v">@</tspan><tspan class="a">github</tspan></text>
-<text x="496.40000000000003" y="194.0" class="m mu ln" style="animation-delay:0.21s">------------</text>
-<text x="496.40000000000003" y="217.0" class="m ln" style="animation-delay:0.27s"><tspan class="k">OS</tspan><tspan class="v" x="608.4000000000001">Android · ColorOS · HyperOS</tspan></text>
-<text x="496.40000000000003" y="240.0" class="m ln" style="animation-delay:0.33s"><tspan class="k">Host</tspan><tspan class="v" x="608.4000000000001">github.com/suqi8</tspan></text>
-<text x="496.40000000000003" y="263.0" class="m ln" style="animation-delay:0.39s"><tspan class="k">Uptime</tspan><tspan class="v" x="608.4000000000001">2 years, 10 months, 17 days</tspan></text>
-<text x="496.40000000000003" y="286.0" class="m ln" style="animation-delay:0.45s"><tspan class="k">Shell</tspan><tspan class="v" x="608.4000000000001">Kotlin · Compose Multiplatform</tspan></text>
-<text x="496.40000000000003" y="309.0" class="m ln" style="animation-delay:0.51s"><tspan class="k">Languages</tspan><tspan class="v" x="608.4000000000001">Rust 78%  Kotlin 19%  Python 2%  C 0%</tspan></text>
-<text x="496.40000000000003" y="332.0" class="m ln" style="animation-delay:0.57s"><tspan class="k">Focus</tspan><tspan class="v" x="608.4000000000001">OShin · COUI · ImageStudio · NaiCode</tspan></text>
-<text x="496.40000000000003" y="355.0" class="m ln" style="animation-delay:0.63s"><tspan class="k">Contact</tspan><tspan class="v" x="608.4000000000001">github.com/suqi8 · issues welcome</tspan></text>
-<text x="496.40000000000003" y="401.0" class="m ln" style="animation-delay:0.75s"><tspan class="k">Repos</tspan><tspan class="v" x="608.4000000000001">16 original · 41 public</tspan></text>
-<text x="496.40000000000003" y="424.0" class="m ln" style="animation-delay:0.81s"><tspan class="k">Stars</tspan><tspan class="v" x="608.4000000000001">★ 1,620</tspan></text>
-<text x="496.40000000000003" y="447.0" class="m ln" style="animation-delay:0.87s"><tspan class="k">Followers</tspan><tspan class="v" x="608.4000000000001">134</tspan></text>
-<text x="496.40000000000003" y="470.0" class="m ln" style="animation-delay:0.93s"><tspan class="k">Commits</tspan><tspan class="v" x="608.4000000000001">3,436</tspan></text>
-<text x="496.40000000000003" y="493.0" class="m ln" style="animation-delay:0.99s"><tspan class="k">Contrib</tspan><tspan class="v" x="608.4000000000001">5,047 in the last year</tspan></text>
-<text x="496.40000000000003" y="516.0" class="m ln" style="animation-delay:1.05s"><tspan class="k">Streak</tspan><tspan class="v" x="608.4000000000001">9 days · best 22</tspan></text>
-<g class="ln" style="animation-delay:1.17s">
-<rect x="496.40000000000003" y="548.0" width="26" height="16" rx="4" fill="#ff9ec0"/>
-<rect x="526.4000000000001" y="548.0" width="26" height="16" rx="4" fill="#ffc8a2"/>
-<rect x="556.4000000000001" y="548.0" width="26" height="16" rx="4" fill="#fff1a8"/>
-<rect x="586.4000000000001" y="548.0" width="26" height="16" rx="4" fill="#b8f0c8"/>
-<rect x="616.4000000000001" y="548.0" width="26" height="16" rx="4" fill="#a6e4ff"/>
-<rect x="646.4000000000001" y="548.0" width="26" height="16" rx="4" fill="#b9c8ff"/>
-<rect x="676.4000000000001" y="548.0" width="26" height="16" rx="4" fill="#d7c8ff"/>
-<rect x="706.4000000000001" y="548.0" width="26" height="16" rx="4" fill="#e7e2f0"/>
+<path class="tw" style="animation-delay:0.0s" fill="#b85a7e" d="M613.6 121.5 Q615.28 125.82 619.6 127.5 Q615.28 129.18 613.6 133.5 Q611.9200000000001 129.18 607.6 127.5 Q611.9200000000001 125.82 613.6 121.5z"/>
+<path class="tw" style="animation-delay:0.8s" fill="#3b8fd0" d="M627.6 132.0 Q628.58 134.52 631.1 135.5 Q628.58 136.48 627.6 139.0 Q626.62 136.48 624.1 135.5 Q626.62 134.52 627.6 132.0z"/>
+<path class="tw" style="animation-delay:1.5s" fill="#b85a7e" d="M637.6 120.9 Q638.328 122.772 640.2 123.5 Q638.328 124.228 637.6 126.1 Q636.8720000000001 124.228 635.0 123.5 Q636.8720000000001 122.772 637.6 120.9z"/>
+<text x="496.40000000000003" y="136.5" class="m ln" style="animation-delay:0.15s"><tspan class="k">suqi8</tspan><tspan class="v">@</tspan><tspan class="a">github</tspan></text>
+<text x="496.40000000000003" y="159.5" class="m mu ln" style="animation-delay:0.21s">------------</text>
+<text x="496.40000000000003" y="182.5" class="m ln" style="animation-delay:0.27s"><tspan class="k">OS</tspan><tspan class="v" x="608.4000000000001">Android · ColorOS · HyperOS</tspan></text>
+<text x="496.40000000000003" y="205.5" class="m ln" style="animation-delay:0.33s"><tspan class="k">Host</tspan><tspan class="v" x="608.4000000000001">github.com/suqi8</tspan></text>
+<text x="496.40000000000003" y="228.5" class="m ln" style="animation-delay:0.39s"><tspan class="k">Uptime</tspan><tspan class="v" x="608.4000000000001">2 years, 10 months, 17 days</tspan></text>
+<text x="496.40000000000003" y="251.5" class="m ln" style="animation-delay:0.45s"><tspan class="k">Shell</tspan><tspan class="v" x="608.4000000000001">Kotlin · Compose Multiplatform</tspan></text>
+<text x="496.40000000000003" y="274.5" class="m ln" style="animation-delay:0.51s"><tspan class="k">Languages</tspan><tspan class="v" x="608.4000000000001">Rust 78%  Kotlin 19%  Python 2%  C 0%</tspan></text>
+<text x="496.40000000000003" y="297.5" class="m ln" style="animation-delay:0.57s"><tspan class="k">Focus</tspan><tspan class="v" x="608.4000000000001">OShin · COUI · ImageStudio · NaiCode</tspan></text>
+<text x="496.40000000000003" y="320.5" class="m ln" style="animation-delay:0.63s"><tspan class="k">Contact</tspan><tspan class="v" x="608.4000000000001">github.com/suqi8 · issues welcome</tspan></text>
+<text x="496.40000000000003" y="366.5" class="m ln" style="animation-delay:0.75s"><tspan class="k">Repos</tspan><tspan class="v" x="608.4000000000001">16 original · 41 public</tspan></text>
+<text x="496.40000000000003" y="389.5" class="m ln" style="animation-delay:0.81s"><tspan class="k">Stars</tspan><tspan class="v" x="608.4000000000001">★ 1,620</tspan></text>
+<text x="496.40000000000003" y="412.5" class="m ln" style="animation-delay:0.87s"><tspan class="k">Followers</tspan><tspan class="v" x="608.4000000000001">134</tspan></text>
+<text x="496.40000000000003" y="435.5" class="m ln" style="animation-delay:0.93s"><tspan class="k">Commits</tspan><tspan class="v" x="608.4000000000001">7,348</tspan></text>
+<text x="496.40000000000003" y="458.5" class="m ln" style="animation-delay:0.99s"><tspan class="k">Contrib</tspan><tspan class="v" x="608.4000000000001">5,047 in the last year</tspan></text>
+<text x="496.40000000000003" y="481.5" class="m ln" style="animation-delay:1.05s"><tspan class="k">Streak</tspan><tspan class="v" x="608.4000000000001">9 days · best 22</tspan></text>
+<text x="496.40000000000003" y="504.5" class="m ln" style="animation-delay:1.11s"><tspan class="k">This week</tspan><tspan class="v" x="608.4000000000001">70 contributions</tspan></text>
+<text x="496.40000000000003" y="527.5" class="m ln" style="animation-delay:1.17s"><tspan class="k">Fav day</tspan><tspan class="v" x="608.4000000000001">Mondays</tspan></text>
+<text x="496.40000000000003" y="550.5" class="m ln" style="animation-delay:1.23s"><tspan class="k">Mood</tspan><tspan class="v" x="608.4000000000001">(=^･ω･^=) ✧ on a roll</tspan></text>
+<g class="ln" style="animation-delay:1.35s">
+<rect x="496.40000000000003" y="582.5" width="26" height="16" rx="4" fill="#ff9ec0"/>
+<rect x="526.4000000000001" y="582.5" width="26" height="16" rx="4" fill="#ffc8a2"/>
+<rect x="556.4000000000001" y="582.5" width="26" height="16" rx="4" fill="#fff1a8"/>
+<rect x="586.4000000000001" y="582.5" width="26" height="16" rx="4" fill="#b8f0c8"/>
+<rect x="616.4000000000001" y="582.5" width="26" height="16" rx="4" fill="#a6e4ff"/>
+<rect x="646.4000000000001" y="582.5" width="26" height="16" rx="4" fill="#b9c8ff"/>
+<rect x="676.4000000000001" y="582.5" width="26" height="16" rx="4" fill="#d7c8ff"/>
+<rect x="706.4000000000001" y="582.5" width="26" height="16" rx="4" fill="#e7e2f0"/>
 </g>
-<text x="496.40000000000003" y="591.0" class="m ln" style="animation-delay:1.23s"><tspan class="k">suqi8</tspan><tspan class="v">@github:~$ </tspan><tspan class="cur a">▌</tspan></text>
+<text x="496.40000000000003" y="625.5" class="m ln" style="animation-delay:1.41s"><tspan class="k">suqi8</tspan><tspan class="v">@github:~$ </tspan><tspan class="cur a">▌</tspan></text>
+<g opacity="0.14" transform="rotate(62 932 738)"><g fill="#b85a7e" transform="translate(932 738) scale(0.95)"><ellipse cx="0" cy="3" rx="5" ry="4.2"/><circle cx="-5.4" cy="-3" r="2.1"/><circle cx="-2" cy="-6" r="2.1"/><circle cx="2" cy="-6" r="2.1"/><circle cx="5.4" cy="-3" r="2.1"/></g></g>
+<g opacity="0.21" transform="rotate(62 964 735)"><g fill="#b85a7e" transform="translate(964 735) scale(0.95)"><ellipse cx="0" cy="3" rx="5" ry="4.2"/><circle cx="-5.4" cy="-3" r="2.1"/><circle cx="-2" cy="-6" r="2.1"/><circle cx="2" cy="-6" r="2.1"/><circle cx="5.4" cy="-3" r="2.1"/></g></g>
+<g opacity="0.28" transform="rotate(62 996 720)"><g fill="#b85a7e" transform="translate(996 720) scale(0.95)"><ellipse cx="0" cy="3" rx="5" ry="4.2"/><circle cx="-5.4" cy="-3" r="2.1"/><circle cx="-2" cy="-6" r="2.1"/><circle cx="2" cy="-6" r="2.1"/><circle cx="5.4" cy="-3" r="2.1"/></g></g>
+<g opacity="0.35" transform="rotate(62 1028 717)"><g fill="#b85a7e" transform="translate(1028 717) scale(0.95)"><ellipse cx="0" cy="3" rx="5" ry="4.2"/><circle cx="-5.4" cy="-3" r="2.1"/><circle cx="-2" cy="-6" r="2.1"/><circle cx="2" cy="-6" r="2.1"/><circle cx="5.4" cy="-3" r="2.1"/></g></g>
 </svg>

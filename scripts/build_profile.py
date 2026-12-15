@@ -253,6 +253,38 @@ def portrait_dots() -> tuple[int, int, list[tuple[int, int, str, float, bool]]]:
     return cols, rows, dots
 
 
+# ------------------------------------------------------------------- cute bits
+WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+
+
+def mood(cur: int, week: int) -> str:
+    if cur >= 7:
+        return "(=^･ω･^=) ✧ on a roll"
+    if week >= 20:
+        return "(•̀ω•́)و busy week"
+    if cur >= 1:
+        return "(•ω•) ♪ coding"
+    return "(-ω-) zzZ napping"
+
+
+def cat(x: float, y: float, s: float, fill: str, eye: str) -> str:
+    return (
+        f'<g transform="translate({x} {y}) scale({s})">'
+        f'<path d="M-9 -2 L-8 -12 L-2 -7 Q0 -8 2 -7 L8 -12 L9 -2 Q9 7 0 7 Q-9 7 -9 -2z" fill="{fill}"/>'
+        f'<circle cx="-3.6" cy="-1" r="1.3" fill="{eye}"/><circle cx="3.6" cy="-1" r="1.3" fill="{eye}"/>'
+        f'<path d="M-1.6 2.2 Q0 3.6 1.6 2.2" fill="none" stroke="{eye}" stroke-width="1" stroke-linecap="round"/>'
+        "</g>"
+    )
+
+
+def sparkle(x: float, y: float, r: float, fill: str, delay: float) -> str:
+    k = r * 0.28
+    return (
+        f'<path class="tw" style="animation-delay:{delay:.1f}s" fill="{fill}" '
+        f'd="M{x} {y-r} Q{x+k} {y-k} {x+r} {y} Q{x+k} {y+k} {x} {y+r} Q{x-k} {y+k} {x-r} {y} Q{x-k} {y-k} {x} {y-r}z"/>'
+    )
+
+
 # ------------------------------------------------------------------- card
 def render_card(t: dict, data: dict, grid) -> str:
     cols, rows, dots = grid
@@ -282,6 +314,9 @@ def render_card(t: dict, data: dict, grid) -> str:
         ("Commits", fmt(data["commits"])),
         ("Contrib", f"{fmt(data['contrib_total'])} in the last year"),
         ("Streak", f"{data['streak_cur']} days · best {data['streak_best']}"),
+        ("This week", f"{data['week']} contributions"),
+        ("Fav day", f"{data['fav_day']}s"),
+        ("Mood", mood(data["streak_cur"], data["week"])),
     ]
     lines.append(None)
     lines.append("__palette__")
@@ -298,7 +333,8 @@ def render_card(t: dict, data: dict, grid) -> str:
         ".ln{opacity:0;animation:in .45s ease-out forwards}",
         "@keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}",
         ".cur{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}",
-        "@media (prefers-reduced-motion:reduce){.ln{animation:none;opacity:1}.cur{animation:none}}",
+        ".tw{animation:tw 2.4s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.25}50%{opacity:.9}}",
+        "@media (prefers-reduced-motion:reduce){.ln{animation:none;opacity:1}.cur,.tw{animation:none}}",
         "</style>",
         f'<defs><linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t["bg"]}"/><stop offset="1" stop-color="{t.get("bg2", t["bg"])}"/></linearGradient></defs>',
         f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="14" fill="url(#bgg)" stroke="{t["border"]}"/>',
@@ -309,6 +345,7 @@ def render_card(t: dict, data: dict, grid) -> str:
         o.append(f'<circle cx="{22 + i * 20}" cy="{BAR/2}" r="6" fill="{c}"/>')
     o.append(f'<text x="{W/2}" y="{BAR/2 + 5}" text-anchor="middle" class="m mu" font-size="13">{esc(USER)}@{esc(CFG["prompt_host"])}: ~ — neofetch</text>')
 
+    o.append(cat(W - 34, BAR / 2 + 2, 1.05, t["muted"], t["bg"]))
     o.append('<g>')
     for x, y, color, fade, is_bg in dots:
         cx, cy = sx + x * cell + cell / 2, sy + y * cell + cell / 2
@@ -325,6 +362,8 @@ def render_card(t: dict, data: dict, grid) -> str:
     for i, ln in enumerate(lines):
         delay = f' style="animation-delay:{0.15 + i*0.06:.2f}s"'
         if ln == "__title__":
+            tx = right_x + 8.6 * (len(USER) + 1 + len(CFG["prompt_host"])) + 14
+            o += [sparkle(tx, y - 9, 6, t["key"], 0), sparkle(tx + 14, y - 1, 3.5, t["accent"], 0.8), sparkle(tx + 24, y - 13, 2.6, t["key"], 1.5)]
             o.append(f'<text x="{right_x}" y="{y}" class="m ln"{delay}><tspan class="k">{esc(USER)}</tspan><tspan class="v">@</tspan><tspan class="a">{esc(CFG["prompt_host"])}</tspan></text>')
         elif ln == "__rule__":
             o.append(f'<text x="{right_x}" y="{y}" class="m mu ln"{delay}>{"-" * (len(USER) + 1 + len(CFG["prompt_host"]))}</text>')
@@ -342,6 +381,9 @@ def render_card(t: dict, data: dict, grid) -> str:
         y += lh
     y += 6
     o.append(f'<text x="{right_x}" y="{y}" class="m ln" style="animation-delay:{0.15 + len(lines)*0.06:.2f}s"><tspan class="k">{esc(USER)}</tspan><tspan class="v">@{esc(CFG["prompt_host"])}:~$ </tspan><tspan class="cur a">▌</tspan></text>')
+    for i in range(4):
+        px_, py_ = W - 150 + i * 32, H - 26 - i * 9 + (6 if i % 2 else 0)
+        o.append(f'<g opacity="{0.14 + i * 0.07:.2f}" transform="rotate(62 {px_} {py_})">{paw(px_, py_, 0.95, t["key"])}</g>')
     o.append("</svg>")
     return "\n".join(o)
 
@@ -418,6 +460,8 @@ def render_heatmap(t: dict, data: dict) -> str:
         o.append(f'<rect x="{lx + i*step}" y="{ly}" width="{cell}" height="{cell}" rx="3.5" fill="{c}"/>')
     o.append(f'<text x="{lx + 5*step + 4}" y="{ly + 10}" font-family="{FONT}" font-size="11" fill="{t["muted"]}">more</text>')
     o.append(f'<text x="{PAD}" y="{ly + 10}" font-family="{FONT}" font-size="11" fill="{t["muted"]}">updated {esc(data["today"].isoformat())}</text>')
+    bd, bn, _ = max(days, key=lambda d: d[1])
+    o.append(f'<text x="{W/2}" y="{ly + 10}" text-anchor="middle" font-family="{FONT}" font-size="11" fill="{t["muted"]}">busiest day <tspan fill="{t["key"]}" font-weight="700">{bd.strftime("%b %d")} · {bn}</tspan> ♡</text>')
     o.append("</svg>")
     return "\n".join(o)
 
@@ -466,6 +510,8 @@ def main() -> None:
         "days": days,
         "streak_cur": cur,
         "streak_best": best,
+        "week": sum(n for _, n, _ in days[-7:]),
+        "fav_day": WEEKDAYS[max(range(7), key=lambda w: sum(n for d, n, _ in days if d.weekday() == w))],
     }
     by_name = {r["full_name"].lower(): r for r in repos}
     grid = portrait_dots()
