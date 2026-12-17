@@ -388,6 +388,7 @@
 <rect class="c" style="animation-delay:1.46s" x="964.5" y="90" width="13" height="13" rx="3.5" fill="#ead8df"><title>2026-12-14: 20</title></rect>
 <rect class="c" style="animation-delay:1.46s" x="964.5" y="106" width="13" height="13" rx="3.5" fill="#ead8df"><title>2026-12-15: 57</title></rect>
 <rect class="c" style="animation-delay:1.47s" x="964.5" y="122" width="13" height="13" rx="3.5" fill="#ead8df"><title>2026-12-16: 45</title></rect>
+<rect class="c" style="animation-delay:1.47s" x="964.5" y="138" width="13" height="13" rx="3.5" fill="#f2edef"><title>2026-12-17: 0</title></rect>
 <text x="928" y="218" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#9a8c94">less</text>
 <rect x="936" y="208" width="13" height="13" rx="3.5" fill="#f2edef"/>
 <rect x="952" y="208" width="13" height="13" rx="3.5" fill="#ead8df"/>
@@ -395,6 +396,6 @@
 <rect x="984" y="208" width="13" height="13" rx="3.5" fill="#c995ab"/>
 <rect x="1000" y="208" width="13" height="13" rx="3.5" fill="#b2728d"/>
 <text x="1020" y="218" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#9a8c94">more</text>
-<text x="26" y="218" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#9a8c94">updated 2026-12-16</text>
+<text x="26" y="218" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#9a8c94">updated 2026-12-17</text>
 <text x="541.0" y="218" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#9a8c94">busiest day <tspan fill="#b85a7e" font-weight="700">Nov 09 · 438</tspan> ♡</text>
 </svg>
