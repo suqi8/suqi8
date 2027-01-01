@@ -2,21 +2,21 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/card-dark.svg?v=eeb790c5d1">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/card-light.svg?v=eeb790c5d1">
-  <img alt="suqi8 neofetch" src="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/card-light.svg?v=eeb790c5d1" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/card-dark.svg?v=ad3fd1fead">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/card-light.svg?v=ad3fd1fead">
+  <img alt="suqi8 neofetch" src="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/card-light.svg?v=ad3fd1fead" width="100%">
 </picture>
 
 <p>
-<a href="https://github.com/suqi8/OShin"><img alt="OShin" src="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/button-0.svg?v=51e7860d4c" width="32%"></a>
-<a href="https://github.com/suqi8/coui"><img alt="COUI" src="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/button-1.svg?v=9ea3875209" width="32%"></a>
+<a href="https://github.com/suqi8/OShin"><img alt="OShin" src="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/button-0.svg?v=0c3f75796f" width="32%"></a>
+<a href="https://github.com/suqi8/coui"><img alt="COUI" src="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/button-1.svg?v=d85856a2fd" width="32%"></a>
 <a href="https://github.com/suqi8/ImageStudio"><img alt="ImageStudio" src="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/button-2.svg?v=b16efdb272" width="32%"></a>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/heatmap-dark.svg?v=964bb47e01">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/heatmap-light.svg?v=964bb47e01">
-  <img alt="contribution heatmap" src="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/heatmap-light.svg?v=964bb47e01" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/heatmap-dark.svg?v=b55c1f1a37">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/heatmap-light.svg?v=b55c1f1a37">
+  <img alt="contribution heatmap" src="https://raw.githubusercontent.com/suqi8/suqi8/main/assets/generated/heatmap-light.svg?v=b55c1f1a37" width="100%">
 </picture>
 
 </div>
